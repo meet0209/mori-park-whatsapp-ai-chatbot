@@ -15,7 +15,7 @@ GEMINI_MODEL = 'gemini-2.5-flash'  # Free tier model
 
 # Inactivity Settings
 # Inactivity timer settings (in minutes)
-INACTIVITY_TIMEOUT_MINUTES = 1  # Temporarily set to 1 minute for testing
+INACTIVITY_TIMEOUT_MINUTES = 10
 FOLLOW_UP_MESSAGE = "Hi! Are you still interested in Mori Park? I'm here if you have any questions! 😊"
 
 # FAQ File Path
