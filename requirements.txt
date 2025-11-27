@@ -1,0 +1,6 @@
+google-generativeai
+pandas
+openpyxl
+selenium
+webdriver-manager
+python-dotenv
